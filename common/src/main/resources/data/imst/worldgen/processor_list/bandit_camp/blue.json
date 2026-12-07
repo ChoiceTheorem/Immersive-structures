@@ -10,11 +10,11 @@
 					"input_predicate": {
 						"predicate_type": "minecraft:blockstate_match",
 						"block_state": {
-							"Name": "minecraft:lime_terracotta"
+							"id": "minecraft:lime_terracotta"
 						}
 					},
 					"output_state": {
-						"Name": "minecraft:light_blue_terracotta"
+						"id": "minecraft:light_blue_terracotta"
 					}
 				},
 				{
@@ -24,11 +24,11 @@
 					"input_predicate": {
 						"predicate_type": "minecraft:blockstate_match",
 						"block_state": {
-							"Name": "minecraft:green_terracotta"
+							"id": "minecraft:green_terracotta"
 						}
 					},
 					"output_state": {
-						"Name": "minecraft:blue_terracotta"
+						"id": "minecraft:blue_terracotta"
 					}
 				},
 				{
@@ -41,7 +41,7 @@
 						"probability": 0.3
 					},
 					"output_state": {
-						"Name": "minecraft:coarse_dirt"
+						"id": "minecraft:coarse_dirt"
 					}
 				},
 				{
@@ -54,7 +54,7 @@
 						"probability": 0.3
 					},
 					"output_state": {
-						"Name": "minecraft:dirt_path"
+						"id": "minecraft:dirt_path"
 					}
 				},
 				{
@@ -67,7 +67,7 @@
 						"probability": 0.3
 					},
 					"output_state": {
-						"Name": "minecraft:podzol"
+						"id": "minecraft:podzol"
 					}
 				}
 			]

@@ -13,7 +13,7 @@
 						"probability": 0.2
 					},
 					"output_state": {
-						"Name": "minecraft:cracked_deepslate_bricks"
+						"id": "minecraft:cracked_deepslate_bricks"
 					}
 				}
 			]

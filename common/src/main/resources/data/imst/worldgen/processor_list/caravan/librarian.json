@@ -12,7 +12,7 @@
 						"block": "minecraft:white_wool"
 					},
 					"output_state": {
-						"Name": "minecraft:lectern"
+						"id": "minecraft:lectern"
 					}
 				}
 			]

@@ -19,14 +19,14 @@ javaVersion = "[25,)"
 [[dependencies.imst]]
 modId = "neoforge"
 type = "required"
-versionRange = "[26.1,26.4)"
+versionRange = "[26.3.0.0-beta,26.4)"
 ordering = "NONE"
 side = "BOTH"
 
 [[dependencies.imst]]
 modId = "minecraft"
 type = "required"
-versionRange = "[26.1,26.4)"
+versionRange = "[26.3,26.4)"
 ordering = "NONE"
 side = "BOTH"
 

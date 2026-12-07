@@ -13,7 +13,7 @@
                         "predicate_type": "minecraft:always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:gold_block"
+                        "id": "minecraft:gold_block"
                     }
                 }
             ]

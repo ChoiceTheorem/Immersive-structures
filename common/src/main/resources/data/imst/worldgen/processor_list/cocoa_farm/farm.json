@@ -13,8 +13,8 @@
 						"probability": 0.25
 					},
 					"output_state": {
-						"Name": "minecraft:carrots",
-						"Properties": {
+						"id": "minecraft:carrots",
+						"properties": {
 							"age": "7"
 						}
 					}
@@ -29,8 +29,8 @@
 						"probability": 0.25
 					},
 					"output_state": {
-						"Name": "minecraft:potatoes",
-						"Properties": {
+						"id": "minecraft:potatoes",
+						"properties": {
 							"age": "7"
 						}
 					}
@@ -45,8 +45,8 @@
 						"probability": 0.25
 					},
 					"output_state": {
-						"Name": "minecraft:beetroots",
-						"Properties": {
+						"id": "minecraft:beetroots",
+						"properties": {
 							"age": "3"
 						}
 					}

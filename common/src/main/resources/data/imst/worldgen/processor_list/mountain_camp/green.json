@@ -12,7 +12,7 @@
 						"block": "minecraft:white_wool"
 					},
 					"output_state": {
-						"Name": "minecraft:lime_wool"
+						"id": "minecraft:lime_wool"
 					}
 				}
 			]
@@ -29,7 +29,7 @@
 						"block": "minecraft:light_gray_wool"
 					},
 					"output_state": {
-						"Name": "minecraft:green_wool"
+						"id": "minecraft:green_wool"
 					}
 				}
 			]

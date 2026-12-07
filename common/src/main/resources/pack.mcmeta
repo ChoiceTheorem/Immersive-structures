@@ -1,6 +1,13 @@
 {
-    "pack":{
-        "pack_format": 15,
-        "description": "More structures pack by ChoiceTheorem"
+    "pack": {
+        "description": "More structures pack by ChoiceTheorem",
+        "min_format": [
+            121,
+            0
+        ],
+        "max_format": [
+            121,
+            0
+        ]
     }
 }

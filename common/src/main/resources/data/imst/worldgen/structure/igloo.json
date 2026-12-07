@@ -9,8 +9,7 @@
 				{
 					"type": "minecraft:zombie_villager",
 					"weight": 1,
-					"minCount": 1,
-					"maxCount": 1
+					"count": 1
 				}
 			]
 		}

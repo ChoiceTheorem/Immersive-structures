@@ -12,7 +12,7 @@
 						"block": "minecraft:white_wool"
 					},
 					"output_state": {
-						"Name": "minecraft:smithing_table"
+						"id": "minecraft:smithing_table"
 					}
 				}
 			]

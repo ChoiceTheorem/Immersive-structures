@@ -16,7 +16,7 @@
                         "predicate_type": "always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:cobblestone"
+                        "id": "minecraft:cobblestone"
                     }
                 },
                 {
@@ -32,7 +32,7 @@
                         "predicate_type": "always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:mossy_cobblestone"
+                        "id": "minecraft:mossy_cobblestone"
                     }
                 },
                 {
@@ -48,7 +48,7 @@
                         "predicate_type": "always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:coarse_dirt"
+                        "id": "minecraft:coarse_dirt"
                     }
                 },
                 {
@@ -64,7 +64,7 @@
                         "predicate_type": "always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:rooted_dirt"
+                        "id": "minecraft:rooted_dirt"
                     }
                 },
                 {
@@ -79,7 +79,7 @@
                         "predicate_type": "always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:dirt_path"
+                        "id": "minecraft:dirt_path"
                     }
                 }
             ]

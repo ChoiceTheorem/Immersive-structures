@@ -1,0 +1,20 @@
+{
+	"type": "minecraft:block_pile",
+	"state_provider": {
+		"type": "minecraft:weighted",
+		"entries": [
+			{
+				"weight": 1,
+				"data": {
+					"id": "minecraft:honey_block"
+				}
+			},
+			{
+				"weight": 3,
+				"data": {
+					"id": "minecraft:honeycomb_block"
+				}
+			}
+		]
+	}
+}

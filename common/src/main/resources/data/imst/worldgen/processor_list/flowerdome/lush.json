@@ -13,7 +13,7 @@
                         "block": "minecraft:grass_block"
                     },
                     "output_state": {
-                        "Name": "minecraft:moss_block"
+                        "id": "minecraft:moss_block"
                     }
                 }
             ]

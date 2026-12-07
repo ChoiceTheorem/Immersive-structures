@@ -13,7 +13,7 @@
 						"probability": 0.3
 					},
 					"output_state": {
-						"Name": "minecraft:coarse_dirt"
+						"id": "minecraft:coarse_dirt"
 					}
 				},
 				{
@@ -26,7 +26,7 @@
 						"probability": 0.3
 					},
 					"output_state": {
-						"Name": "minecraft:dirt_path"
+						"id": "minecraft:dirt_path"
 					}
 				},
 				{
@@ -39,7 +39,7 @@
 						"probability": 0.3
 					},
 					"output_state": {
-						"Name": "minecraft:podzol"
+						"id": "minecraft:podzol"
 					}
 				}
 			]

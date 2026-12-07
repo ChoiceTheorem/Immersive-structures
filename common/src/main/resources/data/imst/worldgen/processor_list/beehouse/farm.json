@@ -13,8 +13,8 @@
 						"probability": 0.25
 					},
 					"output_state": {
-						"Name": "minecraft:carrots",
-						"Properties": {
+						"id": "minecraft:carrots",
+						"properties": {
 							"age": "7"
 						}
 					}
@@ -29,8 +29,8 @@
 						"probability": 0.25
 					},
 					"output_state": {
-						"Name": "minecraft:potatoes",
-						"Properties": {
+						"id": "minecraft:potatoes",
+						"properties": {
 							"age": "7"
 						}
 					}
@@ -45,8 +45,8 @@
 						"probability": 0.25
 					},
 					"output_state": {
-						"Name": "minecraft:beetroots",
-						"Properties": {
+						"id": "minecraft:beetroots",
+						"properties": {
 							"age": "3"
 						}
 					}
@@ -69,7 +69,7 @@
                         "predicate_type": "always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:cobblestone"
+                        "id": "minecraft:cobblestone"
                     }
                 },
                 {
@@ -85,7 +85,7 @@
                         "predicate_type": "always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:mossy_cobblestone"
+                        "id": "minecraft:mossy_cobblestone"
                     }
                 },
                 {
@@ -101,7 +101,7 @@
                         "predicate_type": "always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:coarse_dirt"
+                        "id": "minecraft:coarse_dirt"
                     }
                 },
                 {
@@ -117,7 +117,7 @@
                         "predicate_type": "always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:rooted_dirt"
+                        "id": "minecraft:rooted_dirt"
                     }
                 },
                 {
@@ -132,7 +132,7 @@
                         "predicate_type": "always_true"
                     },
                     "output_state": {
-                        "Name": "minecraft:dirt_path"
+                        "id": "minecraft:dirt_path"
                     }
                 }
             ]
